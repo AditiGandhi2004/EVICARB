@@ -1,0 +1,6 @@
+shipment_id,supplier,manufacturer,period,reported_distance_km,tonnes,factor,subcontractors,gps_telematics_km,gps_telematics_sd_km,fuel_invoice_km,fuel_invoice_sd_km,manufacturer_claim_km,manufacturer_claim_sd_km,carrier_declaration_km,carrier_declaration_sd_km
+SH-1042,GreenRoute Logistics,Northstar Foods,2026-Q3,520,18,0.105,RapidHaul Subcontracting,491,7,478,14,520,26,505,22
+SH-1043,GreenRoute Logistics,Northstar Foods,2026-Q3,505,12.5,0.105,RapidHaul Subcontracting,470,7,462,14,505,25,498,22
+SH-1044,Apex Freight Co.,TerraHome Goods,2026-Q3,390,24,0.088,BlueLane Regional Carrier > Apex Fleet Services,398,7,405,13,390,20,392,18
+SH-1045,Apex Freight Co.,TerraHome Goods,2026-Q3,410,9,0.088,BlueLane Regional Carrier,410,16,408,12,410,21,,
+SH-1046,SunPath Transport,EverField Retail,2026-Q3,680,15,0.112,EcoMiles Fleet Partner,625,8,612,16,680,34,650,24
